@@ -1,0 +1,9 @@
+.internal
+/docs/specs/
+.idea
+resources/**
+
+input/**
+!input/.gitkeep
+output/**
+!output/.gitkeep
