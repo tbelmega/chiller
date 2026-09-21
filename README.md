@@ -1,6 +1,6 @@
 # chiller
 
-A writing engine. The name honors German poet Friedrich Schiller, who wrote well without any of this.
+A writing engine. The name honors classical German playwright Friedrich Schiller, who wrote well without any of this.
 
 ## What this is
 
